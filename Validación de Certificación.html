@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validador de Certificados - AUDAMEX</title>
+    <style>
+        /* DISEÑO ACTUALIZADO */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+            color: #333;
+        }
+        .header {
+            background-color: #f0f2f5;
+            padding: 20px;
+            border-bottom: 1px solid #ddd;
+        }
+        .header-content {
+            display: flex;
+            align-items: center;
+            max-width: 800px;
+            margin: 0 auto;
+            gap: 20px; /* Espacio entre logo y texto */
+        }
+        /* Estilo para el círculo del logo */
+        .logo-container {
+            width: 80px;
+            height: 80px;
+            background-color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            border: 1px solid #eee;
+            overflow: hidden;
+        }
+        .logo-container img {
+            width: 85%;
+            height: auto;
+        }
+        .header-text h1 {
+            font-size: 24px;
+            color: #666;
+            margin: 0;
+            font-weight: normal;
+        }
+        .brand {
+            font-size: 22px;
+            margin: 5px 0 0 0;
+            color: #444;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 600px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        .company-name {
+            background-color: #ced4da; /* Color gris de la imagen */
+            padding: 10px;
+            font-weight: bold;
+            font-size: 18px;
+            color: #374151;
+            margin-bottom: 20px;
+        }
+        .data-row {
+            margin-bottom: 15px;
+        }
+        .label {
+            background-color: #6b7280;
+            color: white;
+            padding: 2px 6px;
+            font-size: 13px;
+            font-weight: bold;
+            border-radius: 2px;
+            display: inline-block;
+            margin-bottom: 4px;
+        }
+        .value {
+            display: block;
+            font-size: 15px;
+            color: #000;
+            font-weight: 500;
+            line-height: 1.4;
+        }
+        .justify { text-align: justify; }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-content">
+            <div class="logo-container">
+                <img src="https://www.audamex.com/images/logo.png" alt="Logo AUDAMEX">
+            </div>
+            <div class="header-text">
+                <h1>Validador de Certificados</h1>
+                <p class="brand">AUDAMEX</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="company-name">
+            PROCESADORA DE ALIMENTOS GOSACA S.A. DE C.V.
+        </div>
+
+        <div class="data-row">
+            <span class="label">No. de Certificado:</span>
+            <span class="value">SGIA-07-2015</span>
+        </div>
+
+        <div class="data-row">
+            <span class="label">Vigencia del Certificado:</span>
+            <span class="value"> 31 DE DICIEMBRE DE 2026</span>
+        </div>
+
+        <div class="data-row">
+            <span class="label">Alcance:</span>
+            <span class="value justify">Comercialización de productos alimenticios perecederos y no perecederos, desde la compra, almacenamiento, integración, acondicionamiento (armado de despensas), logística y entrega de productos al cliente. Preparación de alimentos en nuestras instalaciones o en las del cliente.</span>
+        </div>
+
+        <div class="data-row">
+            <span class="label">Sistema de Gestión Certificado:</span>
+            <span class="value">ISO 22000 Sistema de Gestión de Inocuidad de los Alimentos</span>
+        </div>
+
+        <div class="data-row">
+            <span class="label">Estatus de la Certificación:</span>
+            <span class="value"><strong>VIGENTE</strong></span>
+        </div>
+    </main>
+
+</body>
+</html>
